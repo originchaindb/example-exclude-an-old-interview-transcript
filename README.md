@@ -1,6 +1,6 @@
 # Exclude an old interview transcript
 
-**Audio archives** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3305) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#exclude-an-old-interview-transcript)
+**Audio archives** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3305)
 
 **Which transcript has the latest correction?** An archivist corrected an interview. Both copies contain the same search term, so matching words alone won't pick the newest version.
 
